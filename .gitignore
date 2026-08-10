@@ -1,0 +1,10 @@
+.env
+.runtime-data/
+backups/
+logs/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+*.swp
+~$*
